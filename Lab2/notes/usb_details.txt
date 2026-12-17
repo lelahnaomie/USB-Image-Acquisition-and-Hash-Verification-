@@ -1,0 +1,19 @@
+NAME    SIZE MODEL      VENDOR   SERIAL   TRAN
+sdb     7.4G Flash Disk Generic  5A88BB1A usb
+└─sdb1  7.4G                              
+Disk /dev/sdb: 7.36 GiB, 7903117312 bytes, 15435776 sectors
+Disk model: Flash Disk      
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+Disklabel type: dos
+Disk identifier: 0x64e618e8
+
+Device     Boot Start      End  Sectors  Size Id Type
+/dev/sdb1       10752 15435775 15425024  7.4G  b W95 FAT32
+7903117312
+ID_MODEL=Flash_Disk
+ID_SERIAL=Generic_Flash_Disk_5A88BB1A-0:0
+ID_VENDOR=Generic
+dd (coreutils) 9.7
+2026-12-17 02:19:18
